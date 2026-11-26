@@ -1,0 +1,6 @@
+{
+  "name": "Munni AI",
+  "description": "My Personal AI Assistant – Ultimate Edition. A warm Bengali personal AI companion with permanent memory, safety controls, and mobile automation previews.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
